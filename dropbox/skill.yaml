@@ -1,0 +1,5 @@
+name: "dropbox"
+title: "Dropbox"
+description: "Find, read, upload, download and share Dropbox files and folders through the Muse Dropbox connector. (Kelola file Dropbox.)"
+category: "Work and knowledge"
+include_in_prompt: false

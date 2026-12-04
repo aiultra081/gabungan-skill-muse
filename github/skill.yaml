@@ -1,0 +1,5 @@
+name: "github"
+title: "GitHub"
+description: "Search and work with GitHub repositories, issues and pull requests through the Muse GitHub connector. (Cari dan kelola repo, issue, dan pull request GitHub.)"
+category: "Work and knowledge"
+include_in_prompt: false

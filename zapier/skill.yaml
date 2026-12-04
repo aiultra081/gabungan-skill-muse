@@ -1,0 +1,5 @@
+name: "zapier"
+title: "Zapier"
+description: "Run Zapier actions across connected apps and trigger Zaps through the Muse Zapier connector. (Jalankan otomatisasi Zapier antar aplikasi.)"
+category: "Work and knowledge"
+include_in_prompt: false

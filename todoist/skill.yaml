@@ -1,0 +1,5 @@
+name: "todoist"
+title: "Todoist"
+description: "Read and manage Todoist tasks, projects, labels and reminders through the Muse Todoist connector. (Kelola tugas Todoist.)"
+category: "Work and knowledge"
+include_in_prompt: false

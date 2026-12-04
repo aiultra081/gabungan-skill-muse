@@ -1,0 +1,5 @@
+name: "vercel"
+title: "Vercel"
+description: "Deploy websites to Vercel and inspect projects, deployments and logs through the Muse Vercel connector. (Deploy website ke Vercel.)"
+category: "Work and knowledge"
+include_in_prompt: false

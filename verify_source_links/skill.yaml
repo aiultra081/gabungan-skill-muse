@@ -1,0 +1,20 @@
+name: verify_source_links
+title: Verify Source Links Before Presenting Them
+description: Verify every external link against its source page or thread before presenting it, and present only links the source actually contains.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-0b419c4c-22e5-28c1-0057-05e47f902f3f
+  - message:assistant-msg-d3b2f4e3-a3b4-4ef0-a34d-a2f2b77a4f2b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, in sessions that present external links from a source, no generic or guessed URL is presented, every presented URL was seen in the source or opened and matched to its item, and any unverified item is listed without a link or not presented.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-30 the assistant presented 16 GitHub projects from a Threads thread with generic https://github.com/ links for eight items that had no URL in the thread (message:assistant-msg-0b419c4c-22e5-28c1-0057-05e47f902f3f). The next morning the assistant corrected the list to only the eight projects whose GitHub links were actually in the thread and warned that the other eight links were not real (message:assistant-msg-d3b2f4e3-a3b4-4ef0-a34d-a2f2b77a4f2b). Skill search for verifying a URL against its source found no general skill covering this check. laporan_media_publikasi_harian covers only Facebook links in the Bapas Magelang report, and documents covers tying findings to a source but not preventing a guessed URL from being presented. A loaded checklist that forces collecting only links present in the source, opening each candidate link, and presenting only matched links addresses the fabrication directly. Other window signals were not proposed: the five managed skills remain inside their measurement windows, the IDX close correction is already covered by idx_official_close_check, the Litmas approval stall is a scheduled-job approval block rather than a managed-document gap, the repeated handoff suppression candidates concern trigger cadence outside this loop, and the 58 tool failures are isolated single instances across different tools with no shared mechanism in the detail given.'
+  review_after: 2026-12-31T11:00:45.039930+00:00
+  reviewed_at: 2026-12-01T11:00:45.039930+00:00
+  run_id: sirun_79ae0320c74b4650940490644b79a7e2

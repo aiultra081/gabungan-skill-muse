@@ -1,0 +1,5 @@
+name: humanize-writing
+title: Humanize Writing
+description: Rewrites, paraphrases, and humanizes Bahasa Indonesia or English text while preserving meaning and avoiding fabricated facts. Use when rewriting AI-flavored prose to sound natural, paraphrasing without altering claims, removing formulaic AI slop, checking EYD 2022 or English grammar, verifying factual grounding, formatting citations, or evaluating rewrite quality. Source: bimajanuri/humanize-writing on GitHub, MIT, installed 28 Nov 2026.
+category: Writing
+include_in_prompt: false

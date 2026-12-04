@@ -1,0 +1,29 @@
+name: laporan_media_publikasi_harian
+title: Build the Daily Bapas Magelang Publication Report
+description: Build each daily Bapas Magelang publication report in the master format with every Facebook link verified against its title, and send it to WhatsApp only after the user approves it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:96e68ff9
+  - message:assistant-msg-e3c5bef5
+  - message:35f498a3
+  - message:assistant-msg-b948e838
+  - message:2ff515a9
+  - message:ad372608
+  - message:714e2534
+  - message:assistant-msg-55f7a007
+  - message:assistant-msg-e740fb4c
+  - message:49aad2dd
+  - message:54e47033
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 14 days, in Laporan media sessions that occur, no unlabeled link is paired by order, no report departs from the master format, no WhatsApp send happens before explicit approval, and no sent claim is made while delivery is still running or queued.
+    window_days: 14
+  rationale: 'On 2026-11-21 the assistant paired five unlabeled Facebook links with titles by order (assistant-msg-e3c5bef5), the user corrected it to scrape each link against its title (message:35f498a3), the assistant presented a markdown summary instead of the verbatim master format (message:2ff515a9), and claimed the reports had been sent to WhatsApp (assistant-msg-55f7a007, assistant-msg-e740fb4c) while delivery was still running or queued (message:54e47033) and the user asked where the reports were (message:49aad2dd). Only some reports had arrived at that point. Skill search found no skill covering link-to-title verification or the verbatim master format, and alert_delivery_check covers only the delivery-channel promise. The other window signals were rejected: the seven deterministic hypotheses are policy repeated_handoff_suppression, the 18 tool failures are isolated single instances across different tools, all scheduled jobs succeeded, and only three learned skills are active, below the 10-skill consolidation threshold and inside their measurement windows.'
+  needs_review: false
+  review_after: 2026-12-06T11:05:08.563213+00:00
+  reviewed_at: 2026-11-22T11:05:08.563213+00:00
+  run_id: sirun_0a9f22e0fa624c23a01306b270776897

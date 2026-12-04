@@ -1,0 +1,5 @@
+name: "zoom"
+title: "Zoom"
+description: "Schedule and list Zoom meetings and read recordings through the Muse Zoom connector. (Jadwalkan rapat Zoom dan baca rekamannya.)"
+category: "Work and knowledge"
+include_in_prompt: false

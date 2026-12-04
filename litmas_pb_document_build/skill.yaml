@@ -1,0 +1,25 @@
+name: litmas_pb_document_build
+title: Build a Litmas PB Report in the Master Format
+description: Build and revise a Litmas PB report in Google Drive from the master format, capturing dictated data silently and verifying the file before upload.
+category: Writing
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d6159d64-35b7-4bb1-b27b-f212a3aa43a3
+  - message:324db8b2-570e-4f44-bfdb-ade93a0f4e3f
+  - message:assistant-msg-07a9feec-f6cf-4e7a-8709-06a35600c042
+  - message:assistant-msg-6709cfee-0340-4521-ac06-e93351293eb7
+  - message:105edc4b-21be-4e17-8c75-06862fb58883
+  - message:ca0ecf81-aa56-494d-ac4b-bee7d0bc2dee
+  - message:bb26ae7f-a734-41d8-bce1-76630d9f269b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, in Litmas PB document sessions that occur, there is no user correction for an interrupted dictation, no Drive file uploaded in the wrong format, and no edit that overwrites the user's latest Drive version.
+    window_days: 30
+  rationale: 'On 2026-11-27 the assistant overwrote the Litmas PB Drive file with a draft written in another format and the user complained that the format had changed (message:d6159d64-35b7-4bb1-b27b-f212a3aa43a3, message:324db8b2-570e-4f44-bfdb-ade93a0f4e3f), and the assistant repeatedly interrupted voice dictation with long or truncated replies (message:assistant-msg-07a9feec-f6cf-4e7a-8709-06a35600c042, message:assistant-msg-6709cfee-0340-4521-ac06-e93351293eb7) despite the user repeating the save-silently rule several times (message:105edc4b-21be-4e17-8c75-06862fb58883, message:ca0ecf81-aa56-494d-ac4b-bee7d0bc2dee, message:bb26ae7f-a734-41d8-bce1-76630d9f269b). Skill search found no skill covering a Litmas PB document build from a master format in Drive: litmas_paraphrase covers only developing dictated points into storytelling sentences, and documents is generic. A loaded checklist for this recurring document workflow addresses both lapses directly. Other signals were rejected: the Laporan media pairing ambiguity was handled as the existing laporan_media_publikasi_harian skill requires by asking the user, the 67 tool failures were isolated single instances across different tools, 0 cron runs failed, and only 4 managed skills are active, below the 10-skill consolidation threshold.'
+  needs_review: false
+  review_after: 2026-12-27T11:04:51.637144+00:00
+  reviewed_at: 2026-11-27T11:04:51.637144+00:00
+  run_id: sirun_86d77b15b80c4645af6ce7ffc3c0e693

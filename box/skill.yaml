@@ -1,0 +1,5 @@
+name: "box"
+title: "Box"
+description: "Find, read, upload, download and share Box files and folders through the Muse Box connector. (Kelola file Box.)"
+category: "Work and knowledge"
+include_in_prompt: false

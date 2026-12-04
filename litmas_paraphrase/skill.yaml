@@ -1,0 +1,24 @@
+name: litmas_paraphrase
+title: Develop Litmas Points into Storytelling Sentences
+description: Develop the user's dictated Litmas points into effective, direct, storytelling sentences without changing their meaning, and deliver only the completion line.
+category: Writing
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:4839da6f-f677-4e1e-80fe-c9f6ec99f2e2
+  - message:assistant-msg-4597c318-02ce-40e4-b30e-5bef07070280
+  - message:assistant-msg-f42a9e21-bf4d-499d-aea5-107e2dce05be
+  - message:assistant-msg-851b391e-ce6c-4dc9-942a-b9be2b45e9e0
+  - message:assistant-msg-10711e50-9b4d-44cc-9f84-0e8dc515b6ef
+  - message:assistant-msg-bfadb371-a3e1-4301-bcb1-8243a298a6f6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, in Litmas sessions that occur, there is no user correction for omitted dictated content, no added material beyond the user sentences, and no paraphrase read aloud or repeated in chat after the completion line.
+    window_days: 30
+  rationale: 'In the Litmas window the assistant repeatedly read paraphrases aloud or repeated them in chat after the standing rule to use only the completion line, omitted the dictated SMP-to-arrest narrative until the user asked why it was not written (message:4839da6f-f677-4e1e-80fe-c9f6ec99f2e2), and misspelled the client name as Bopi. The rule already sits in MEMORY.md and was still broken several times in one session, including a completion-line reply followed by a story summary, so a loaded checklist that forces a point-by-point completeness check before delivery addresses the lapse directly. Skill search found no Litmas paraphrase skill; translation covers translation, not developing dictated points into storytelling sentences. Other window signals were not proposed: the eight terminal tool failures were isolated single instances across different tools, all scheduled jobs succeeded, the Gmail verification stop was a platform block already handled by not repeating the attempt, and both published skills remain inside their measurement windows.'
+  needs_review: false
+  review_after: 2026-12-21T11:05:49.868839+00:00
+  reviewed_at: 2026-11-21T11:05:49.868839+00:00
+  run_id: sirun_7181e69b4e71480bb752fbda3b046a4f

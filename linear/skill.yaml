@@ -1,0 +1,5 @@
+name: "linear"
+title: "Linear"
+description: "Track Linear engineering issues, priorities and cycles through the Muse Linear connector. (Kelola issue dan proyek Linear.)"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "asana"
+title: "Asana"
+description: "Manage Asana projects and tasks, owners and due dates through the Muse Asana connector. (Kelola proyek dan tugas Asana.)"
+category: "Work and knowledge"
+include_in_prompt: false

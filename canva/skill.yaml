@@ -1,0 +1,5 @@
+name: "canva"
+title: "Canva"
+description: "Create, edit and export Canva designs through the Muse Canva connector. (Buat dan edit desain Canva.)"
+category: "Work and knowledge"
+include_in_prompt: false

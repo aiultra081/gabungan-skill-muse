@@ -1,0 +1,24 @@
+name: alert_delivery_check
+title: Verify Alert Delivery Before You Promise It
+description: Verify the delivery channel can actually reach the user before promising an alert, push, or WhatsApp message, and offer only the delivery that is proven to work.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-7a980b2f-4fe8-4876-b15f-8d89dc1c9960
+  - message:d9472a05-512c-4282-945b-87bcf93052c2
+  - message:assistant-msg-145858e9-6b04-4e10-9205-bcf88e399c58
+  - message:038efb1d-df0d-45ad-a39f-24f803a2b424
+  - message:assistant-msg-5fa666f9-4f09-4b7e-ab04-ad04cbf03829
+  - message:assistant-msg-024bcaae-eb27-4ee9-b68e-e09a3dca0958
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, alert or WhatsApp requests in the evidence show no promise of push or WhatsApp delivery made before the channel check, and every scheduled alert states its check interval and its delivery limit.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-11-18 conversation the agent promised push alerts and said a scheduled check would deliver to the phone, then after the user said the Muse app cannot be downloaded in the user country it offered WhatsApp as the working route and gave the Connect WhatsApp link. The user then reported the link would not open, and the agent conceded the link is an app deep link that requires the unavailable app. The standing docs already state the correct limits. Web chat has no push after the tab is closed, push does not override silent mode or Do Not Disturb, delivery cannot be verified, scheduled checks are periodic and not real time monitoring, and WhatsApp linking is an app owned flow where link pending means the app flow is unfinished. No existing skill surfaced by skill search covers this check before promising delivery. Messaging covers messages to other people and Scheduling covers meeting times. The new skill makes the check discoverable through skill search and requires the status check and the plain statement of limits before any alert promise. The single browser_open failure in the packet was one isolated tool failure with no recurrence and is not used as a basis for this proposal.
+  review_after: 2026-12-18T17:59:48.240080+00:00
+  reviewed_at: 2026-11-18T17:59:48.240080+00:00
+  run_id: sirun_2d7215fb0938467981a7821ef9c01a3e

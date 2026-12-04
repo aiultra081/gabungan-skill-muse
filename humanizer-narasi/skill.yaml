@@ -1,0 +1,5 @@
+name: humanizer-narasi
+title: Humanizer Narasi Bahasa Indonesia
+description: Tulis ulang teks Bahasa Indonesia (narasi, artikel, tesis, laporan pengawasan/Litmas) agar terdengar seperti ditulis manusia yang kompeten, tanpa mengubah makna, fakta, angka, nama, atau kutipan. Satu skill gabungan dari empat sumber (humanizer-indonesia, humanizer-id, humanize-writing, indonesian-academic-writing) — satu standar, tanpa bentrok. Dipakai untuk semua penulisan Litmas.
+category: Writing
+include_in_prompt: false

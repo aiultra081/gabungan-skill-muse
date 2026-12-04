@@ -1,0 +1,5 @@
+name: "slack"
+title: "Slack"
+description: "List Slack channels, read and search messages and threads, and send messages through the Muse Slack connector. (Baca dan kirim pesan Slack.)"
+category: "Work and knowledge"
+include_in_prompt: false

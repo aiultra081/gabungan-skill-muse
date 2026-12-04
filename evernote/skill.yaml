@@ -1,0 +1,5 @@
+name: "evernote"
+title: "Evernote"
+description: "Search and create Evernote notes and notebooks through the Muse Evernote connector. (Cari dan buat catatan Evernote.)"
+category: "Work and knowledge"
+include_in_prompt: false

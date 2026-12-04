@@ -1,0 +1,24 @@
+name: idx_official_close_check
+title: Verify Indonesian Stock Closing Prices
+description: Verify the official closing price for each Indonesian stock before reporting a portfolio close or a target distance.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-f274cb1f-52b0-4892-9846-538c36845c99
+  - message:assistant-msg-0440dc69-2426-44fe-b031-1fff2095bf95
+  - message:1ffdcbdc-097d-400a-bb89-1a647f375361
+  - message:assistant-msg-20b015cd-2e6f-42d1-9f3d-f956ea20a029
+  - message:assistant-msg-2cc57907-ae01-4e89-b511-43e19dd00151
+  - scheduler_job:laporan-harian-portfolio-1800
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days daily Indonesian portfolio reports show no user correction of a reported closing price and no close taken from a last traded or intraday price, with each close labelled official and sourced.
+    window_days: 30
+  rationale: 'The assistant reported BULL at 226 from a last trade quote and the user corrected it to the official close of 232, which flipped the reported profit and loss and changed the stop loss distance. The same window shows an intraday snapshot reported separately from a close and a user correction of an approximate average. The daily portfolio report runs every day at 18.00 WIB so the same check recurs daily. No existing skill found by skill search covers official close verification for Indonesian stocks, and no connector found by connector search covers IDX prices. Other window signals were not proposed: the six tool failures were isolated single instances, the video inconsistency was a single merged clip already mitigated in session with a character bible, the TikTok login failures were a site block rather than a reusable method, the repeated handoff suppression candidates concern trigger cadence outside this loop, and alert_delivery_check remains inside its measurement window to 2026-12-18.'
+  needs_review: false
+  review_after: 2026-12-20T11:03:33.970006+00:00
+  reviewed_at: 2026-11-20T11:03:33.970006+00:00
+  run_id: sirun_fadfff67667d4cde8f75f8f1e06d0841

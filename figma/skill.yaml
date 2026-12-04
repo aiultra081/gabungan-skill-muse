@@ -1,0 +1,5 @@
+name: "figma"
+title: "Figma"
+description: "Read Figma files, pages and components and export assets through the Muse Figma connector. (Baca desain Figma dan ekspor asetnya.)"
+category: "Work and knowledge"
+include_in_prompt: false

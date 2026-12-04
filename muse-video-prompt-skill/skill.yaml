@@ -1,0 +1,5 @@
+name: muse-video-prompt-skill
+title: Muse Video Prompt Skill
+description: Alur prompt video bawaan Muse dari penulisan prompt sampai film jadi, template enam bagian, sambung multi-segmen, dan verifikasi frame. Dipakai saat guru meminta video AI dari Muse.
+category: Work and knowledge
+include_in_prompt: false
